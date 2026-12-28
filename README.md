@@ -1,6 +1,6 @@
 # Masrawy: Egyptian Restaurant Website
 
-A one-page restaurant website built with **HTML** and the **W3.CSS** framework. It introduces a fictional Egyptian restaurant, *Masrawy*, and shows its signature dishes: koshari, fatta, hawawshi and mixed grill.
+A one-page restaurant website built with **HTML** and the **W3.CSS** framework. It introduces a fictional Egyptian restaurant, *Masrawy*, and shows its signature dishes: koshari, fatta, mixed grill and more.
 
 ## Sections
 
